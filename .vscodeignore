@@ -1,0 +1,6 @@
+.vscode/**
+.gitignore
+scripts/**
+preview/**
+**/.DS_Store
+**/*.tgz

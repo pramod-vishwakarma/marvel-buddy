@@ -1,0 +1,168 @@
+{
+  "name": "marvel-buddy",
+  "displayName": "Marvel Buddy",
+  "description": "A tiny buddy (22+ charms: Spider-Man, Venom, Iron Man, Batman, Naruto, Pikachu, custom images...) hanging from a rope in the top-right corner of your editor. Offline, lightweight, zero telemetry.",
+  "version": "0.3.3",
+  "publisher": "pramod-dev",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Fun",
+    "Other"
+  ],
+  "keywords": [
+    "fun",
+    "marvel",
+    "spiderman",
+    "avatar",
+    "superhero",
+    "spider-man",
+    "charm",
+    "hangly",
+    "dc",
+    "anime"
+  ],
+  "extensionKind": [
+    "ui"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "marvelBuddy.toggle",
+        "title": "Marvel Buddy: Toggle Buddy"
+      },
+      {
+        "command": "marvelBuddy.changeCharacter",
+        "title": "Marvel Buddy: Change Charm"
+      },
+      {
+        "command": "marvelBuddy.nextCharacter",
+        "title": "Marvel Buddy: Next Charm"
+      },
+      {
+        "command": "marvelBuddy.addCustomCharm",
+        "title": "Marvel Buddy: Add Custom Charm from Image..."
+      },
+      {
+        "command": "marvelBuddy.addCustomCharmFromClipboard",
+        "title": "Marvel Buddy: Add Custom Charm from Clipboard"
+      },
+      {
+        "command": "marvelBuddy.removeCustomCharm",
+        "title": "Marvel Buddy: Remove Custom Charm..."
+      },
+      {
+        "command": "marvelBuddy.bigger",
+        "title": "Marvel Buddy: Bigger"
+      },
+      {
+        "command": "marvelBuddy.smaller",
+        "title": "Marvel Buddy: Smaller"
+      },
+      {
+        "command": "marvelBuddy.showDiagnostics",
+        "title": "Marvel Buddy: Show Diagnostics"
+      },
+      {
+        "command": "marvelBuddy.hide",
+        "title": "Marvel Buddy: Hide (Screen Share Safe)"
+      },
+      {
+        "command": "marvelBuddy.show",
+        "title": "Marvel Buddy: Show"
+      }
+    ],
+    "configuration": {
+      "title": "Marvel Buddy",
+      "properties": {
+        "marvelBuddy.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the buddy in the editor's top-right corner."
+        },
+        "marvelBuddy.character": {
+          "type": "string",
+          "default": "spiderman-hang",
+          "markdownDescription": "Charm id that hangs in your corner (e.g. `spiderman-hang`, `venom`, `batman`, `pikachu`, or a custom charm id). Easiest via the command 'Marvel Buddy: Change Charm'."
+        },
+        "marvelBuddy.rope": {
+          "type": "string",
+          "enum": [
+            "web",
+            "golden",
+            "chain",
+            "neon",
+            "none"
+          ],
+          "enumDescriptions": [
+            "Classic web thread",
+            "Golden thread",
+            "Silver chain",
+            "Neon glow rope",
+            "No rope — buddy hangs directly"
+          ],
+          "default": "golden",
+          "description": "Rope style the buddy hangs from."
+        },
+        "marvelBuddy.animation": {
+          "type": "boolean",
+          "default": true,
+          "description": "Play the pendulum sway animation."
+        },
+        "marvelBuddy.animationSpeed": {
+          "type": "number",
+          "default": 400,
+          "minimum": 100,
+          "maximum": 2000,
+          "description": "Base swing speed (ms reference; lower = faster)."
+        },
+        "marvelBuddy.size": {
+          "type": "number",
+          "default": 32,
+          "minimum": 16,
+          "maximum": 128,
+          "description": "Buddy width in pixels (height is 4:3)."
+        },
+        "marvelBuddy.position": {
+          "type": "string",
+          "enum": [
+            "topRight",
+            "lineEnd"
+          ],
+          "enumDescriptions": [
+            "Hangs from the top-right corner of the editor (default)",
+            "Renders right after the first visible line (fallback mode)"
+          ],
+          "default": "topRight",
+          "description": "Where the buddy appears inside the editor."
+        },
+        "marvelBuddy.visibleWhileCoding": {
+          "type": "boolean",
+          "default": false,
+          "description": "Only show the buddy while a text editor is focused (hidden when you switch to terminal, settings, etc.)."
+        },
+        "marvelBuddy.hideOnBlur": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically hide the buddy when the VS Code window loses focus (extra safety during screen sharing)."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "package": "vsce package"
+  }
+}

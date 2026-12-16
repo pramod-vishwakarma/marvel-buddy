@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 64">
+  <defs>
+    <linearGradient id="suitR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7e0f1a"/>
+      <stop offset="0.28" stop-color="#c01f2e"/>
+      <stop offset="0.5" stop-color="#d93241"/>
+      <stop offset="0.75" stop-color="#a51726"/>
+      <stop offset="1" stop-color="#6e0b14"/>
+    </linearGradient>
+    <linearGradient id="suitB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#101b3a"/>
+      <stop offset="0.3" stop-color="#22366e"/>
+      <stop offset="0.55" stop-color="#2c4488"/>
+      <stop offset="0.8" stop-color="#1a2a56"/>
+      <stop offset="1" stop-color="#0c1530"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0cf7a"/>
+      <stop offset="0.5" stop-color="#d9a24a"/>
+      <stop offset="1" stop-color="#a5741f"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="0.4" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.7" stop-color="#e8ecf2"/>
+      <stop offset="1" stop-color="#b9c2ce"/>
+    </radialGradient>
+  </defs>
+  <g transform="rotate(0 24 6)">
+<path d="M24 0 Q22 7.75 24 15.5" fill="none" stroke="#9aa4af" stroke-width="1.9" stroke-dasharray="1.4 1.6" stroke-linecap="round"/>
+    <circle cx="24" cy="24" r="8" fill="#d22c3b" stroke="#7a101a" stroke-width="0.9"/>
+    <path d="M17.4 24 q2.7 -2.6 5.4 0 q-2.7 3.2 -5.4 0 z" fill="#f4f4f4" stroke="#1c1c22" stroke-width="0.5"/>
+    <path d="M25.2 24 q2.7 -2.6 5.4 0 q-2.7 3.2 -5.4 0 z" fill="#f4f4f4" stroke="#1c1c22" stroke-width="0.5"/>
+    <path d="M24 13.6 V8.4 M21.6 14.6 L19.4 9.8 M26.4 14.6 L28.6 9.8" stroke="#141418" stroke-width="0.7"/>
+    <circle cx="24" cy="39.5" r="9.6" fill="#d22c3b" stroke="#7a101a" stroke-width="1"/>
+    <path d="M15.6 37.2 Q24 34.4 32.4 37.2 M16.2 41.6 Q24 39.2 31.8 41.6 M17.6 45.4 Q24 43.8 30.4 45.4" fill="none" stroke="#141418" stroke-width="0.7" opacity="0.6"/>
+    <path d="M24 35.4 V47.6 M19 36.4 Q19.6 42 18.8 46.4 M29 36.4 Q28.4 42 29.2 46.4" fill="none" stroke="#141418" stroke-width="0.7" opacity="0.6"/>
+    <path d="M16.2 32.4 Q11.4 30.4 8.8 33.2 L9.6 35.4 Q13.4 35.8 16.6 34.2 Z" fill="#f4f4f4" stroke="#1c1c22" stroke-width="0.6"/>
+    <path d="M31.8 32.4 Q36.6 30.4 39.2 33.2 L38.4 35.4 Q34.6 35.8 31.4 34.2 Z" fill="#f4f4f4" stroke="#1c1c22" stroke-width="0.6"/>
+    <path d="M19.8 47.6 q-6 1.4 -8.4 5.2" stroke="#c11e2b" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M28.2 47.6 q6 1.4 8.4 5.2" stroke="#a01722" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <ellipse cx="10.6" cy="53.6" rx="2.6" ry="1.7" fill="#a01722"/>
+    <ellipse cx="37.4" cy="53.6" rx="2.6" ry="1.7" fill="#c11e2b"/>
+  </g>
+</svg>

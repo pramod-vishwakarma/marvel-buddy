@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 64">
+  <defs>
+    <linearGradient id="suitR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7e0f1a"/>
+      <stop offset="0.28" stop-color="#c01f2e"/>
+      <stop offset="0.5" stop-color="#d93241"/>
+      <stop offset="0.75" stop-color="#a51726"/>
+      <stop offset="1" stop-color="#6e0b14"/>
+    </linearGradient>
+    <linearGradient id="suitB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#101b3a"/>
+      <stop offset="0.3" stop-color="#22366e"/>
+      <stop offset="0.55" stop-color="#2c4488"/>
+      <stop offset="0.8" stop-color="#1a2a56"/>
+      <stop offset="1" stop-color="#0c1530"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0cf7a"/>
+      <stop offset="0.5" stop-color="#d9a24a"/>
+      <stop offset="1" stop-color="#a5741f"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="0.4" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.7" stop-color="#e8ecf2"/>
+      <stop offset="1" stop-color="#b9c2ce"/>
+    </radialGradient>
+  </defs>
+  <g transform="rotate(0 24 6)">
+
+    <path d="M14.6 27.6 q9.4 -8.6 18.8 0 q1 4 -9.4 5 q-10.4 -1 -9.4 -5 z" fill="#25356d" stroke="#16204a" stroke-width="0.9"/>
+    <circle cx="24" cy="24.4" r="7.4" fill="#e8c39a" stroke="#b58a5e" stroke-width="0.8"/>
+    <path d="M17.6 21.6 a7.4 7.4 0 0 1 12.8 0 l-1.8 0 a5.6 5.6 0 0 0 -9.2 0 z" fill="#3a3a44" stroke="#23232b" stroke-width="0.6"/>
+    <path d="M20.8 24.6 q1.4 -1 2.6 -0.2 M24.6 24.4 q1.4 -0.8 2.6 0.2" fill="none" stroke="#3a2c1e" stroke-width="1"/>
+    <circle cx="21.4" cy="24.2" r="1.05" fill="#1a1a1e"/><circle cx="26.6" cy="24.2" r="1.05" fill="#1a1a1e"/>
+    <path d="M23 28.2 q1 0.8 2 0 M22.2 29.8 q1.8 1.2 3.6 0" fill="none" stroke="#3a2c1e" stroke-width="0.8" stroke-linecap="round"/>
+        <path d="M19 31.6 h10 l1.1 9 q-6.1 2 -12.2 0 z" fill="#25356d" stroke="#16204a" stroke-width="0.9"/>
+    <path d="M24 33.4 l0.7 1.5 1.6 0.2 -1.2 1.1 0.3 1.7 -1.4 -0.8 -1.4 0.8 0.3 -1.7 -1.2 -1.1 1.6 -0.2 z" fill="#d9a24a"/>
+    <path d="M20.6 32.2 Q16.8 35 14 42.6" fill="none" stroke="#e8c39a" stroke-width="2.3" stroke-linecap="round"/>
+    <path d="M27.4 32.2 Q31.2 38.2 34 39.4" fill="none" stroke="#e8c39a" stroke-width="2.3" stroke-linecap="round"/>
+    <circle cx="15.4" cy="41.6" r="1.25" fill="#25356d"/>
+    <circle cx="32.6" cy="41.6" r="1.25" fill="#25356d"/>
+    <path d="M18 41.4 h8.8 l1 8.2 q-5.4 2.2 -10.8 0 z" fill="#25356d" stroke="#16204a" stroke-width="0.8"/>
+    <path d="M21.6 49.8 Q21.2 53.8 21.4 58" fill="none" stroke="#25356d" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M26.4 49.8 Q26.8 53.8 26.6 58" fill="none" stroke="#1b2850" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+</svg>
